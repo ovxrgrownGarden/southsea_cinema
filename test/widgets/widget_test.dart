@@ -17,7 +17,7 @@ void main() {
       expect(find.text('The Bad Guys'), findsOneWidget);
       expect(find.text('The Bad Guys 2'), findsOneWidget);
       expect(find.text('£7.99'), findsNWidgets(2));
-      expect(find.text('Book'), findsNWidgets(2));
+      expect(find.text('Book now'), findsNWidgets(2));
     });
   });
 }
