@@ -53,12 +53,6 @@ class _MovieListingState extends State<MovieListing> {
                 widget.movie.synopsis,
                 style: const TextStyle(color: cinemaFontMuted, fontSize: 15),
               ),
-              const SizedBox(height: 24),
-              const Text(
-                'Please note that Discounts / Membership Benefits will be '
-                'applied once you have selected your tickets',
-                style: TextStyle(color: cinemaFontWhite, fontSize: 14),
-              ),
               const SizedBox(height: 12),
               const Text(
                 'Select Quantities (Up to 5 in total)',
