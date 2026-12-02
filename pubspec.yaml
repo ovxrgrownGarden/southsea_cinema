@@ -60,6 +60,7 @@ flutter:
   assets:
     - assets/images/the_bad_guys_2_movie_poster.jpg
     - assets/images/the_bad_guys_movie_poster.jpg
+    - assets/data/movies.json
 
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images

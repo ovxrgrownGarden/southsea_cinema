@@ -1,0 +1,20 @@
+[
+    {
+        "id": "the-bad-guys",
+        "title": "The Bad Guys",
+        "synopsis": "COPY FROM YOUR REPOSITORY",
+        "ageRating": "PG",
+        "screeningTime": "Friday 6:00 PM",
+        "price": 7.99,
+        "posterPath": "assets/images/the_bad_guys_movie_poster.jpg"
+    },
+    {
+        "id": "the-bad-guys-2",
+        "title": "The Bad Guys 2",
+        "synopsis": "COPY FROM YOUR REPOSITORY",
+        "ageRating": "U",
+        "screeningTime": "Friday 8:30 PM",
+        "price": 7.99,
+        "posterPath": "assets/images/the_bad_guys_2_movie_poster.jpg"
+    }
+]
