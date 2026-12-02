@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:southsea_cinema/constants.dart';
 import 'package:southsea_cinema/models/movie.dart';
 import 'package:southsea_cinema/widgets/nav_drawer.dart';
+import 'package:southsea_cinema/widgets/cinema_button.dart';
 
 class MovieListing extends StatefulWidget {
   final Movie movie;
@@ -108,21 +109,19 @@ class _MovieListingState extends State<MovieListing> {
               style: const TextStyle(color: cinemaFontMuted, fontSize: 14),
             ),
             const SizedBox(height: 24),
-            ElevatedButton(
-              style: ElevatedButton.styleFrom(
-                backgroundColor: cinemaBrand,
-                foregroundColor: cinemaFontWhite,
-                shape: const RoundedRectangleBorder(
-                  borderRadius: BorderRadius.zero,
-                ),
-              ),
+            CinemaButton(
+              label: 'Add to order',
               onPressed: () {
                 setState(() {
                   _bookingMessage =
                       'Added $_ticketQuantity tickets to the order';
                 });
               },
-              child: const Text('Add to order'),
+            ),
+            const SizedBox(height: 12),
+            Text(
+              _bookingMessage,
+              style: const TextStyle(color: cinemaFontWhite, fontSize: 14),
             ),
             const SizedBox(height: 12),
             Text(
