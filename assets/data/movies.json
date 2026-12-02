@@ -2,7 +2,7 @@
     {
         "id": "the-bad-guys",
         "title": "The Bad Guys",
-        "synopsis": "COPY FROM YOUR REPOSITORY",
+        "synopsis": "A crew of notorious animal criminals pretends to reform in order to pull off their biggest heist yet, only to discover they might actually enjoy being good.",
         "ageRating": "PG",
         "screeningTime": "Friday 6:00 PM",
         "price": 7.99,
@@ -11,7 +11,7 @@
     {
         "id": "the-bad-guys-2",
         "title": "The Bad Guys 2",
-        "synopsis": "COPY FROM YOUR REPOSITORY",
+        "synopsis": "Trying to go straight, the reformed crew is pulled back into action when a new all-female crew of criminals sets them up for a high-stakes heist that tests their loyalty and their new image.",
         "ageRating": "U",
         "screeningTime": "Friday 8:30 PM",
         "price": 7.99,
