@@ -3,6 +3,8 @@ import 'package:southsea_cinema/constants.dart';
 import 'package:southsea_cinema/models/movie.dart';
 import 'package:southsea_cinema/widgets/nav_drawer.dart';
 import 'package:southsea_cinema/widgets/cinema_button.dart';
+import 'package:southsea_cinema/models/basket_item.dart';
+import 'package:southsea_cinema/repositories/basket_repository.dart';
 
 class MovieListing extends StatefulWidget {
   final Movie movie;
@@ -112,10 +114,19 @@ class _MovieListingState extends State<MovieListing> {
             CinemaButton(
               label: 'Add to order',
               onPressed: () {
-                setState(() {
-                  _bookingMessage =
-                      'Added $_ticketQuantity tickets to the order';
-                });
+                if (_ticketQuantity > 0) {
+                  BasketRepository.instance.addItem(
+                    BasketItem(movie: widget.movie, quantity: _ticketQuantity),
+                  );
+                  setState(() {
+                    _bookingMessage =
+                        'Added $_ticketQuantity tickets to your order';
+                  });
+                } else {
+                  setState(() {
+                    _bookingMessage = 'Please select at least 1 ticket';
+                  });
+                }
               },
             ),
             const SizedBox(height: 12),
@@ -124,10 +135,6 @@ class _MovieListingState extends State<MovieListing> {
               style: const TextStyle(color: cinemaFontWhite, fontSize: 14),
             ),
             const SizedBox(height: 12),
-            Text(
-              _bookingMessage,
-              style: const TextStyle(color: cinemaFontWhite, fontSize: 14),
-            ),
           ],
         ),
       ),
